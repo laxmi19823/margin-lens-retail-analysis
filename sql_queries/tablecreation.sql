@@ -1,0 +1,21 @@
+CREATE TABLE Superstore_clean (
+    Order_ID TEXT,
+    Order_Date TEXT,
+    Ship_Date TEXT,
+    Ship_Mode TEXT,
+    Customer_ID TEXT,
+    Customer_Name TEXT,
+    Segment TEXT,
+    Country TEXT,
+    City TEXT,
+    State TEXT,
+    Region TEXT,
+    Product_ID TEXT,
+    Category TEXT,
+    Sub_Category TEXT,
+    Product_Name TEXT,
+    Sales REAL,
+    Quantity INTEGER,
+    Discount REAL,
+    Profit REAL
+);
